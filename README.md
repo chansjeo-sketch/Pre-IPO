@@ -1,7 +1,5 @@
 # 📎 Overview
 
-test
-
 | 항목 | 내용 |
 | --- | --- |
 | **Feature Name** | Pre-IPO 이벤트 인텔리전스 레이어 |
